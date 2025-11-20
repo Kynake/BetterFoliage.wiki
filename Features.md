@@ -158,4 +158,4 @@ Configurations:
 TODO
 
 ***
-###### _Last updated: Version 1.1.0_
+_Last updated: Version 1.1.0_
