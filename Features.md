@@ -117,6 +117,10 @@ Evergreen trees, like spruce, have a different particle texture:
 
 <img width="960" height="526" alt="falling_leaves_evergreen" src="https://github.com/user-attachments/assets/54b9fec5-685b-4b2a-9f31-22caba26bb79" />
 
+Jungle trees also have a slightly different particle texture:
+
+<img width="960" height="526" alt="falling_leaves_jungle" src="https://github.com/user-attachments/assets/d907628b-307f-4f43-be3f-89fff4c9a95d" />
+
 Configurations:
 
 - **Enable:** Toggle Falling leaves on or off _(default: true)_.
