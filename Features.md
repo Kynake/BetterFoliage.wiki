@@ -113,7 +113,7 @@ Configurations:
 
 <img width="960" height="526" alt="falling_leaves" src="https://github.com/user-attachments/assets/fdc3f773-360e-4c27-a4fb-2c0ce5718f1e" />
 
-Evergreen trees, like spruce, have a different particle texture:
+Coniferous trees, like spruce, have a different particle texture:
 
 <img width="960" height="526" alt="falling_leaves_evergreen" src="https://github.com/user-attachments/assets/54b9fec5-685b-4b2a-9f31-22caba26bb79" />
 
