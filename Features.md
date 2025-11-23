@@ -24,11 +24,13 @@ Comparison:
 
 Configurations:
 
-- **Enable:** Toggle extra cactus textures on or off _(default: true)_.
+- **Stem:** Render additional texture in the main body of cacti _(default: true)_.
+- **Arms:** Render occasional arms in the sides of cactus blocks _(default: true)_.
 - **Distance limit:** Maximum distance from the player at which cactus textures will be rendered _(default: 1000)_.
 - **Size:** Scale of the cactus textures _(default: 0.8)_.
 - **Size variation:** Variation in the scale of the cactus textures _(default: 0.1)_.
 - **Horizontal offset:** Horizontal distance to randomly shift the textures sideways by _(default: 0.1)_.
+- **Arm chance:** Chance for each side of a cactus block to have an arm _(default: 16, equivalent to 16/64 = 25%)_.
 
 ***
 ## Better Lilypad
@@ -197,7 +199,7 @@ Comparison:
 
 Configurations:
 
-- **Enable:** Toggle Round Logs on or off _(default: true)_.
+- **Enable:** Toggle Round Logs on or off _(default: false)_.
 - **Distance limit:** Maximum distance from the player at which round logs will be rendered _(default: 1000)_.
 - **Chamfer radius:** Size of the diagonal section of the log corner, in ratios of the block length. _(default: 0.25)_.
 - **Connected chamfer radius:** Size of the diagonal section of the log corner, when connected to another log block, in ratios of the block length. _(default: 0.44)_.
@@ -239,4 +241,4 @@ Configurations:
 - **Saturation threshold:** Color saturation cutoff between "colorless" blocks (using biome color) and "colorful" blocks (using their own specific color) _(default: 0.1)_.
 
 ***
-_Last updated: Version 1.1.0_
+_Last updated: Version 1.2.0_
