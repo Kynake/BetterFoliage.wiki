@@ -63,7 +63,7 @@ Connected snow can also be enabled in the Connected Grass options menu:
 
 Configurations:
 - **Enable:** Toggle Connected Grass on or off _(default: true)_.
-- **snowEnabled:** Toggle Connected Snow on or off _(default: false)_.
+- **Snow enabled:** Toggle Connected Snow on or off _(default: false)_.
 
 ***
 ## Coral
