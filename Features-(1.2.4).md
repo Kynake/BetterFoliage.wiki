@@ -244,4 +244,4 @@ Configurations:
 - **Saturation threshold:** Color saturation cutoff between "colorless" blocks (using biome color) and "colorful" blocks (using their own specific color) _(default: 0.1)_.
 
 ***
-_Last updated: Version 1.2.0_
+_Last updated: Version 1.2.4_
