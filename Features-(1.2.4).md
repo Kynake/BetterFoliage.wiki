@@ -1,3 +1,6 @@
+This is the list of features and their configs for Better Foliage Legacy Edition versions 1.2.4 or earlier. 
+For versions 2.0.0 or later check the [Features](https://github.com/Kynake/BetterFoliage/wiki/Features) page.
+
 ## Algae
 
 Comparison:
