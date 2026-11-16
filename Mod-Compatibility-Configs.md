@@ -2,16 +2,13 @@ Although the mod already includes compatibility with many mods by default, some 
 
 ***
 ### Biomes O' Plenty
-- **Use rounded leaves:** Allow Biomes O' Plenty to use leaf block textures with transparent corners _(default: true)_.
-
+- **Use rounded leaves:** Allow Biomes O' Plenty to use leaf block textures with transparent corners _(default: true)_.<br>
+I suggest turning this off if you don't plan on using Extra Leaves.
  
-Enabled:
+Comparison:
 
-TODO ADD IMAGE
-
-Disabled:
-
-TODO ADD IMAGE
+<img width="2560" height="1412" alt="bop_compat_on" src="https://github.com/user-attachments/assets/fd0b177a-ae8e-421d-b387-17fded746538" />
+<img width="2560" height="1412" alt="bop_compat_off" src="https://github.com/user-attachments/assets/7cf7c3fa-86f8-42da-8d1b-100d6e46df93" />
 
 ***
 _Last updated: Version 2.0.0_
