@@ -222,16 +222,15 @@ Configurations:
 ## Short Grass and Mycelium
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="short_grass_on" src="https://github.com/user-attachments/assets/29857ec6-3425-4810-9ac5-df6e360bd9f7" />
+<img width="2560" height="1412" alt="short_grass_off" src="https://github.com/user-attachments/assets/2d7cf2d1-336d-48ea-8edd-f4f97c4d8fc7" />
 
 Short grass can also be configured to appear on snow covered grass blocks:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="short_grass_snowed" src="https://github.com/user-attachments/assets/fff2f87d-9d3b-4c0a-8d9f-a3307e1ecffa" />
 
 Short mycelium grass works similarly:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="short_mycelium_on" src="https://github.com/user-attachments/assets/e552a75c-829b-42c1-a229-7618f305f3a8" />
+<img width="2560" height="1412" alt="short_mycelium_off" src="https://github.com/user-attachments/assets/fb7772e4-20a7-4ad4-9d4f-049b23a89808" />
 
 Configurations:
 
