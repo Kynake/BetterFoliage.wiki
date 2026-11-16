@@ -153,8 +153,8 @@ You can also add your own custom leaf particles for other modded trees. For more
 ## Netherrack Vines
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="netherrack_vines_on" src="https://github.com/user-attachments/assets/c44301fa-3e98-49bb-a5e9-fc337e8595bf" />
+<img width="2560" height="1412" alt="netherrack_vines_off" src="https://github.com/user-attachments/assets/1df729d7-3e4b-4588-bc2d-6444e2ca402d" />
 
 Configurations:
 
@@ -169,8 +169,8 @@ Configurations:
 ## Reeds
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="reeds_on" src="https://github.com/user-attachments/assets/4e2926de-a077-4500-a673-dc3a75bb958a" />
+<img width="2560" height="1412" alt="reeds_off" src="https://github.com/user-attachments/assets/4c298bcb-7a79-4810-9712-0de46fa80e18" />
 
 Configurations:
 
@@ -185,13 +185,12 @@ Configurations:
 
 ***
 ## Rising Souls
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="rising_souls" src="https://github.com/user-attachments/assets/f50237e7-8d18-48c1-9c56-4a2b13c2ad5b" />
 
 Configurations:
 
 - **Enabled:** Toggle Rising Souls on or off _(default: true)_.
-- **Particle Spped:** Ascent speed of a soul particle _(default: 0.1)_.
+- **Particle Speed:** Ascent speed of a soul particle _(default: 0.1)_.
 - **Particle Chance:** Chance that a random tick on a Soul Sand block will spawn a particle _(default: 0.02)_.
 - **Perturbation:** Magnitude of perturbation effect. Adds a corkscrew-like motion to the particle _(default: 0.05)_.
 - **Head Size:** Size of the soul head particle _(default: 1)_.
@@ -205,8 +204,8 @@ Configurations:
 ## Round Logs
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="round_logs_on" src="https://github.com/user-attachments/assets/bcd69eaa-a718-4241-b7cd-ce7e3774b6ab" />
+<img width="2560" height="1412" alt="round_logs_off" src="https://github.com/user-attachments/assets/f8c25d56-5543-4c62-9064-851dbf27a595" />
 
 Configurations:
 
