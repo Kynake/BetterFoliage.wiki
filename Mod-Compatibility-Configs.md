@@ -14,3 +14,4 @@ Disabled:
 TODO ADD IMAGE
 
 ***
+_Last updated: Version 2.0.0_

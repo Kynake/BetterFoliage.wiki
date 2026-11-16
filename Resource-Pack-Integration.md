@@ -195,3 +195,6 @@ For example: If the leaf block texture is 16x16 the leaf mask texture will be 32
   `leafmask_32_full.png`<br>
   `leafmask_32_jumbled.png`<br>
   `leafmask_32_spotty.png`
+
+***
+_Last updated: Version 2.0.0_
