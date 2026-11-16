@@ -5,6 +5,8 @@ For versions 1.2.4 or earlier check the [Features (1.2.4)](https://github.com/Ky
 For information about mod-specific configs check the [Mod Compatibility Configs](https://github.com/Kynake/BetterFoliage/wiki/Mod-Compatibility-Configs) wiki page.<br>
 For information about Block Filters check [this](https://github.com/Kynake/BetterFoliage/wiki/Block-Filters) wiki page.<br>
 For information about Biome Filters check [this](https://github.com/Kynake/BetterFoliage/wiki/Biome-Filters) wiki page.
+
+Many of these features can also have additional custom textures added by resource packs. For more information check [this](https://github.com/Kynake/BetterFoliage/wiki/Resource-Pack-Integration) wiki page.
 ***
 
 ## Algae
