@@ -71,8 +71,8 @@ Configurations:
 ## Coral
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="coral_on" src="https://github.com/user-attachments/assets/814103a1-2427-4290-ba33-9402c5bc1546" />
+<img width="2560" height="1412" alt="coral_off" src="https://github.com/user-attachments/assets/92a7dfad-7980-4e79-abf2-e532bb0dc075" />
 
 Configurations:
 
@@ -93,16 +93,19 @@ Configurations:
 ## Extra Leaves
 
 Comparison:
+<img width="2560" height="1412" alt="extra_leaves_on" src="https://github.com/user-attachments/assets/afbe7d10-1264-4f15-8954-7f430a49c3ec" />
+<img width="2560" height="1412" alt="extra_leaves_off" src="https://github.com/user-attachments/assets/99f2a460-e638-408e-8174-13794844f4cd" />
 
-TODO ADD IMAGES
-
-Snow coverings appear when a snow layer block is above a leaf blocks:
-
-TODO ADD IMAGES
+You can enable Dense Mode for even rounder leaves
+<img width="2560" height="1412" alt="dense_mode" src="https://github.com/user-attachments/assets/cbfa40c7-5949-4b96-9099-74be118b0a0e" />
 
 If dense Mode is enabled, the rendering of the base leaf block can then also be disabled:
+<img width="2560" height="1412" alt="no_base_render" src="https://github.com/user-attachments/assets/59583cf5-d4aa-4e3f-bccb-84f3fda56313" />
 
-TODO ADD IMAGES
+Snow coverings appear when a snow layer block is above a leaf blocks:
+<img width="2560" height="1412" alt="snow_cover_on" src="https://github.com/user-attachments/assets/21e80a01-8130-47ea-a5e3-1a051928102c" />
+<img width="2560" height="1412" alt="snow_cover_off" src="https://github.com/user-attachments/assets/6a221d16-6ab1-4e98-a22b-38d98b37bda6" />
+
 
 Configurations:
 
