@@ -7,6 +7,8 @@
 
 [Features](https://github.com/Kynake/BetterFoliage/wiki/Features): Screenshots of each of the mod's features, as well as a list of configurable settings for each of them.
 
+[Mod Compatibility Configs](https://github.com/Kynake/BetterFoliage/wiki/Mod-Compatibility-Configs): Configurable settings that pertain to specific mods.
+
 [Block Filters](https://github.com/Kynake/BetterFoliage/wiki/Block-Filters): How to create block filters for each of the mod's features.
 
 [Biome Filters](https://github.com/Kynake/BetterFoliage/wiki/Biome-Filters): How to create biome filters for features that use them.

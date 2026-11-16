@@ -1,8 +1,8 @@
 This is the list of features and their configs for Better Foliage Legacy Edition versions 2.0.0 or later.
 For versions 1.2.4 or earlier check the [Features (1.2.4)](https://github.com/Kynake/BetterFoliage/wiki/Features-(1.2.4)) page.
 
-For information about Block Filters check [this](https://github.com/Kynake/BetterFoliage/wiki/Block-Filters) wiki page.
-
+For information about mod-specific configs check the [Mod Compatibility Configs](https://github.com/Kynake/BetterFoliage/wiki/Mod-Compatibility-Configs) wiki page.<br>
+For information about Block Filters check [this](https://github.com/Kynake/BetterFoliage/wiki/Block-Filters) wiki page.<br>
 For information about Biome Filters check [this](https://github.com/Kynake/BetterFoliage/wiki/Biome-Filters) wiki page.
 
 ## Algae

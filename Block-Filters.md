@@ -19,8 +19,7 @@ For more information check the [Resource Pack Integration](https://github.com/Ky
 
 ***
 
-For information about configurable features check [this](https://github.com/Kynake/BetterFoliage/wiki/Features) wiki page.
-
+For information about configurable features check [this](https://github.com/Kynake/BetterFoliage/wiki/Features) wiki page.<br>
 For information about Biome Filters check [this](https://github.com/Kynake/BetterFoliage/wiki/Biome-Filters) wiki page.
 
 ***
