@@ -26,8 +26,8 @@ Configurations:
 ## Better Cactus
 
 Comparison:
-<img width="2560" height="1412" alt="better_cactus_on" src="https://github.com/user-attachments/assets/bcd7141e-df05-48ab-be28-2a481ec48dda" />
-<img width="2560" height="1412" alt="better_cactus_off" src="https://github.com/user-attachments/assets/550e190f-e3d6-44ad-80bd-6a16d30594b4" />
+<img width="960" height="526" alt="better_cactus_on" src="https://github.com/user-attachments/assets/bcd7141e-df05-48ab-be28-2a481ec48dda" />
+<img width="960" height="526" alt="better_cactus_off" src="https://github.com/user-attachments/assets/550e190f-e3d6-44ad-80bd-6a16d30594b4" />
 
 Configurations:
 
@@ -42,8 +42,8 @@ Configurations:
 ## Better Lilypads
 
 Comparison:
-<img width="2560" height="1412" alt="better_lilypads_on" src="https://github.com/user-attachments/assets/46bcb8e7-0d95-4370-818f-050721f3fc84" />
-<img width="2560" height="1412" alt="better_lilypads_off" src="https://github.com/user-attachments/assets/8e165bbe-6de9-42c1-9ba8-74cd567bcbd8" />
+<img width="960" height="526" alt="better_lilypads_on" src="https://github.com/user-attachments/assets/46bcb8e7-0d95-4370-818f-050721f3fc84" />
+<img width="960" height="526" alt="better_lilypads_off" src="https://github.com/user-attachments/assets/8e165bbe-6de9-42c1-9ba8-74cd567bcbd8" />
 
 Configurations:
 
@@ -56,12 +56,12 @@ Configurations:
 ## Connected Grass
 
 Comparison:
-<img width="2560" height="1412" alt="connected_grass_on" src="https://github.com/user-attachments/assets/ce553f79-0829-4434-9ab8-9b67fd5c36e2" />
-<img width="2560" height="1412" alt="connected_grass_off" src="https://github.com/user-attachments/assets/6bb64d79-ec2f-458a-80c0-ea16a987afca" />
+<img width="960" height="526" alt="connected_grass_on" src="https://github.com/user-attachments/assets/ce553f79-0829-4434-9ab8-9b67fd5c36e2" />
+<img width="960" height="526" alt="connected_grass_off" src="https://github.com/user-attachments/assets/6bb64d79-ec2f-458a-80c0-ea16a987afca" />
 
 Connected snow can also be enabled in the Connected Grass options menu:
-<img width="2560" height="1412" alt="connected_snow_on" src="https://github.com/user-attachments/assets/7e616c13-8d30-4c65-9df2-899865dafd93" />
-<img width="2560" height="1412" alt="connected_snow_off" src="https://github.com/user-attachments/assets/facf4695-f87a-4875-8827-3f175dc1c3db" />
+<img width="960" height="526" alt="connected_snow_on" src="https://github.com/user-attachments/assets/7e616c13-8d30-4c65-9df2-899865dafd93" />
+<img width="960" height="526" alt="connected_snow_off" src="https://github.com/user-attachments/assets/facf4695-f87a-4875-8827-3f175dc1c3db" />
 
 Configurations:
 - **Enabled:** Toggle Connected Grass on or off _(default: true)_.
@@ -71,8 +71,8 @@ Configurations:
 ## Coral
 
 Comparison:
-<img width="2560" height="1412" alt="coral_on" src="https://github.com/user-attachments/assets/814103a1-2427-4290-ba33-9402c5bc1546" />
-<img width="2560" height="1412" alt="coral_off" src="https://github.com/user-attachments/assets/92a7dfad-7980-4e79-abf2-e532bb0dc075" />
+<img width="960" height="526" alt="coral_on" src="https://github.com/user-attachments/assets/814103a1-2427-4290-ba33-9402c5bc1546" />
+<img width="960" height="526" alt="coral_off" src="https://github.com/user-attachments/assets/92a7dfad-7980-4e79-abf2-e532bb0dc075" />
 
 Configurations:
 
@@ -93,18 +93,18 @@ Configurations:
 ## Extra Leaves
 
 Comparison:
-<img width="2560" height="1412" alt="extra_leaves_on" src="https://github.com/user-attachments/assets/afbe7d10-1264-4f15-8954-7f430a49c3ec" />
-<img width="2560" height="1412" alt="extra_leaves_off" src="https://github.com/user-attachments/assets/99f2a460-e638-408e-8174-13794844f4cd" />
+<img width="960" height="526" alt="extra_leaves_on" src="https://github.com/user-attachments/assets/afbe7d10-1264-4f15-8954-7f430a49c3ec" />
+<img width="960" height="526" alt="extra_leaves_off" src="https://github.com/user-attachments/assets/99f2a460-e638-408e-8174-13794844f4cd" />
 
 You can enable Dense Mode for even rounder leaves
-<img width="2560" height="1412" alt="dense_mode" src="https://github.com/user-attachments/assets/cbfa40c7-5949-4b96-9099-74be118b0a0e" />
+<img width="960" height="526" alt="dense_mode" src="https://github.com/user-attachments/assets/cbfa40c7-5949-4b96-9099-74be118b0a0e" />
 
 If dense Mode is enabled, the rendering of the base leaf block can then also be disabled:
-<img width="2560" height="1412" alt="no_base_render" src="https://github.com/user-attachments/assets/59583cf5-d4aa-4e3f-bccb-84f3fda56313" />
+<img width="960" height="526" alt="no_base_render" src="https://github.com/user-attachments/assets/59583cf5-d4aa-4e3f-bccb-84f3fda56313" />
 
 Snow coverings appear when a snow layer block is above a leaf blocks:
-<img width="2560" height="1412" alt="snow_cover_on" src="https://github.com/user-attachments/assets/21e80a01-8130-47ea-a5e3-1a051928102c" />
-<img width="2560" height="1412" alt="snow_cover_off" src="https://github.com/user-attachments/assets/6a221d16-6ab1-4e98-a22b-38d98b37bda6" />
+<img width="960" height="526" alt="snow_cover_on" src="https://github.com/user-attachments/assets/21e80a01-8130-47ea-a5e3-1a051928102c" />
+<img width="960" height="526" alt="snow_cover_off" src="https://github.com/user-attachments/assets/6a221d16-6ab1-4e98-a22b-38d98b37bda6" />
 
 Configurations:
 
@@ -123,13 +123,13 @@ You can also create your own custom leaf cutout textures for modded leaves. For 
 
 ***
 ## Falling Leaves
-<img width="2560" height="1412" alt="falling_leaves_default" src="https://github.com/user-attachments/assets/a3ad9ac3-38bf-4d05-878a-eff8350dc88b" />
+<img width="960" height="526" alt="falling_leaves_default" src="https://github.com/user-attachments/assets/a3ad9ac3-38bf-4d05-878a-eff8350dc88b" />
 
 Coniferous trees, like spruce, have a different particle texture:
-<img width="2560" height="1412" alt="falling_leaves_spruce" src="https://github.com/user-attachments/assets/583d8521-6047-406f-85c6-43d6feada408" />
+<img width="960" height="526" alt="falling_leaves_spruce" src="https://github.com/user-attachments/assets/583d8521-6047-406f-85c6-43d6feada408" />
 
 Jungle trees also have a slightly different particle texture:
-<img width="2560" height="1412" alt="falling_leaves_jungle" src="https://github.com/user-attachments/assets/f5fec08c-c6d3-423f-92ea-62884f1edc15" />
+<img width="960" height="526" alt="falling_leaves_jungle" src="https://github.com/user-attachments/assets/f5fec08c-c6d3-423f-92ea-62884f1edc15" />
 
 Configurations:
 
@@ -153,8 +153,8 @@ You can also add your own custom leaf particles for other modded trees. For more
 ## Netherrack Vines
 
 Comparison:
-<img width="2560" height="1412" alt="netherrack_vines_on" src="https://github.com/user-attachments/assets/c44301fa-3e98-49bb-a5e9-fc337e8595bf" />
-<img width="2560" height="1412" alt="netherrack_vines_off" src="https://github.com/user-attachments/assets/1df729d7-3e4b-4588-bc2d-6444e2ca402d" />
+<img width="960" height="526" alt="netherrack_vines_on" src="https://github.com/user-attachments/assets/c44301fa-3e98-49bb-a5e9-fc337e8595bf" />
+<img width="960" height="526" alt="netherrack_vines_off" src="https://github.com/user-attachments/assets/1df729d7-3e4b-4588-bc2d-6444e2ca402d" />
 
 Configurations:
 
@@ -169,8 +169,8 @@ Configurations:
 ## Reeds
 
 Comparison:
-<img width="2560" height="1412" alt="reeds_on" src="https://github.com/user-attachments/assets/4e2926de-a077-4500-a673-dc3a75bb958a" />
-<img width="2560" height="1412" alt="reeds_off" src="https://github.com/user-attachments/assets/4c298bcb-7a79-4810-9712-0de46fa80e18" />
+<img width="960" height="526" alt="reeds_on" src="https://github.com/user-attachments/assets/4e2926de-a077-4500-a673-dc3a75bb958a" />
+<img width="960" height="526" alt="reeds_off" src="https://github.com/user-attachments/assets/4c298bcb-7a79-4810-9712-0de46fa80e18" />
 
 Configurations:
 
@@ -185,7 +185,7 @@ Configurations:
 
 ***
 ## Rising Souls
-<img width="2560" height="1412" alt="rising_souls" src="https://github.com/user-attachments/assets/f50237e7-8d18-48c1-9c56-4a2b13c2ad5b" />
+<img width="960" height="526" alt="rising_souls" src="https://github.com/user-attachments/assets/f50237e7-8d18-48c1-9c56-4a2b13c2ad5b" />
 
 Configurations:
 
@@ -204,8 +204,8 @@ Configurations:
 ## Round Logs
 
 Comparison:
-<img width="2560" height="1412" alt="round_logs_on" src="https://github.com/user-attachments/assets/bcd69eaa-a718-4241-b7cd-ce7e3774b6ab" />
-<img width="2560" height="1412" alt="round_logs_off" src="https://github.com/user-attachments/assets/f8c25d56-5543-4c62-9064-851dbf27a595" />
+<img width="960" height="526" alt="round_logs_on" src="https://github.com/user-attachments/assets/bcd69eaa-a718-4241-b7cd-ce7e3774b6ab" />
+<img width="960" height="526" alt="round_logs_off" src="https://github.com/user-attachments/assets/f8c25d56-5543-4c62-9064-851dbf27a595" />
 
 Configurations:
 
@@ -222,15 +222,15 @@ Configurations:
 ## Short Grass and Mycelium
 
 Comparison:
-<img width="2560" height="1412" alt="short_grass_on" src="https://github.com/user-attachments/assets/29857ec6-3425-4810-9ac5-df6e360bd9f7" />
-<img width="2560" height="1412" alt="short_grass_off" src="https://github.com/user-attachments/assets/2d7cf2d1-336d-48ea-8edd-f4f97c4d8fc7" />
+<img width="960" height="526" alt="short_grass_on" src="https://github.com/user-attachments/assets/29857ec6-3425-4810-9ac5-df6e360bd9f7" />
+<img width="960" height="526" alt="short_grass_off" src="https://github.com/user-attachments/assets/2d7cf2d1-336d-48ea-8edd-f4f97c4d8fc7" />
 
 Short grass can also be configured to appear on snow covered grass blocks:
-<img width="2560" height="1412" alt="short_grass_snowed" src="https://github.com/user-attachments/assets/fff2f87d-9d3b-4c0a-8d9f-a3307e1ecffa" />
+<img width="960" height="526" alt="short_grass_snowed" src="https://github.com/user-attachments/assets/fff2f87d-9d3b-4c0a-8d9f-a3307e1ecffa" />
 
 Short mycelium grass works similarly:
-<img width="2560" height="1412" alt="short_mycelium_on" src="https://github.com/user-attachments/assets/e552a75c-829b-42c1-a229-7618f305f3a8" />
-<img width="2560" height="1412" alt="short_mycelium_off" src="https://github.com/user-attachments/assets/fb7772e4-20a7-4ad4-9d4f-049b23a89808" />
+<img width="960" height="526" alt="short_mycelium_on" src="https://github.com/user-attachments/assets/e552a75c-829b-42c1-a229-7618f305f3a8" />
+<img width="960" height="526" alt="short_mycelium_off" src="https://github.com/user-attachments/assets/fb7772e4-20a7-4ad4-9d4f-049b23a89808" />
 
 Configurations:
 

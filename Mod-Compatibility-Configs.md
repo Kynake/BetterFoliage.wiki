@@ -7,8 +7,8 @@ I suggest turning this off if you don't plan on using Extra Leaves.
  
 Comparison:
 
-<img width="2560" height="1412" alt="bop_compat_on" src="https://github.com/user-attachments/assets/fd0b177a-ae8e-421d-b387-17fded746538" />
-<img width="2560" height="1412" alt="bop_compat_off" src="https://github.com/user-attachments/assets/7cf7c3fa-86f8-42da-8d1b-100d6e46df93" />
+<img width="960" height="526" alt="bop_compat_on" src="https://github.com/user-attachments/assets/fd0b177a-ae8e-421d-b387-17fded746538" />
+<img width="960" height="526" alt="bop_compat_off" src="https://github.com/user-attachments/assets/7cf7c3fa-86f8-42da-8d1b-100d6e46df93" />
 
 ***
 _Last updated: Version 2.0.0_
