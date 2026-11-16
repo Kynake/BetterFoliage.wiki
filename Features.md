@@ -26,8 +26,8 @@ Configurations:
 ## Better Cactus
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="better_cactus_on" src="https://github.com/user-attachments/assets/bcd7141e-df05-48ab-be28-2a481ec48dda" />
+<img width="2560" height="1412" alt="better_cactus_off" src="https://github.com/user-attachments/assets/550e190f-e3d6-44ad-80bd-6a16d30594b4" />
 
 Configurations:
 
@@ -42,8 +42,8 @@ Configurations:
 ## Better Lilypads
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="better_lilypads_on" src="https://github.com/user-attachments/assets/46bcb8e7-0d95-4370-818f-050721f3fc84" />
+<img width="2560" height="1412" alt="better_lilypads_off" src="https://github.com/user-attachments/assets/8e165bbe-6de9-42c1-9ba8-74cd567bcbd8" />
 
 Configurations:
 
@@ -56,13 +56,12 @@ Configurations:
 ## Connected Grass
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="connected_grass_on" src="https://github.com/user-attachments/assets/ce553f79-0829-4434-9ab8-9b67fd5c36e2" />
+<img width="2560" height="1412" alt="connected_grass_off" src="https://github.com/user-attachments/assets/6bb64d79-ec2f-458a-80c0-ea16a987afca" />
 
 Connected snow can also be enabled in the Connected Grass options menu:
-
-TODO ADD IMAGES
-
+<img width="2560" height="1412" alt="connected_snow_on" src="https://github.com/user-attachments/assets/7e616c13-8d30-4c65-9df2-899865dafd93" />
+<img width="2560" height="1412" alt="connected_snow_off" src="https://github.com/user-attachments/assets/facf4695-f87a-4875-8827-3f175dc1c3db" />
 
 Configurations:
 - **Enabled:** Toggle Connected Grass on or off _(default: true)_.
