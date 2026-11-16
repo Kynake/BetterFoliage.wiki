@@ -106,7 +106,6 @@ Snow coverings appear when a snow layer block is above a leaf blocks:
 <img width="2560" height="1412" alt="snow_cover_on" src="https://github.com/user-attachments/assets/21e80a01-8130-47ea-a5e3-1a051928102c" />
 <img width="2560" height="1412" alt="snow_cover_off" src="https://github.com/user-attachments/assets/6a221d16-6ab1-4e98-a22b-38d98b37bda6" />
 
-
 Configurations:
 
 - **Enabled:** Toggle Extra Leaves on or off _(default: true)_.
@@ -118,18 +117,19 @@ Configurations:
 - **Dense Mode:** Render a cross square of extra leaves on all three axes of a leaf block, not just the vertical axis _(default: false)_.
 - **Render Base Block:** Should the base leaf block be rendered alongside the extra leaves? Only works with Dense Mode _(default: true)_.
 
+
+The textures used for the Extra Leaves are created dynamically from the base leaf texture and a cutout mask.<br>
+You can also create your own custom leaf cutout textures for modded leaves. For more information check the [Resource Pack Integration](https://github.com/Kynake/BetterFoliage/wiki/Resource-Pack-Integration) wiki page.
+
 ***
 ## Falling Leaves
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="falling_leaves_default" src="https://github.com/user-attachments/assets/a3ad9ac3-38bf-4d05-878a-eff8350dc88b" />
 
 Coniferous trees, like spruce, have a different particle texture:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="falling_leaves_spruce" src="https://github.com/user-attachments/assets/583d8521-6047-406f-85c6-43d6feada408" />
 
 Jungle trees also have a slightly different particle texture:
-
-TODO ADD IMAGES
+<img width="2560" height="1412" alt="falling_leaves_jungle" src="https://github.com/user-attachments/assets/f5fec08c-c6d3-423f-92ea-62884f1edc15" />
 
 Configurations:
 
@@ -146,6 +146,8 @@ Configurations:
 - **Particle Fadeout Time:** How long the leaf fadeout should last, in seconds _(default: 1)_.
 - **Fadeout on ground hit:** Should the leaf immediately start to fade out when hitting the ground? _(default: false)_.
 - **Opaque particles:** Stop transparent blocks obscuring particles even when particle is in front _(default: true)_.
+
+You can also add your own custom leaf particles for other modded trees. For more information check the [Resource Pack Integration](https://github.com/Kynake/BetterFoliage/wiki/Resource-Pack-Integration) wiki page.
 
 ***
 ## Netherrack Vines
