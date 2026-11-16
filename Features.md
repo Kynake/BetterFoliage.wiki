@@ -10,8 +10,8 @@ For information about Biome Filters check [this](https://github.com/Kynake/Bette
 ## Algae
 
 Comparison:
-
-TODO ADD IMAGES
+<img width="960" height="526" alt="algae_on" src="https://github.com/user-attachments/assets/8d772d68-b5a2-42c3-9766-cca58e18e4bc" />
+<img width="960" height="526" alt="algae_off" src="https://github.com/user-attachments/assets/d0c208dd-5263-4851-9411-95786a810f1e" />
 
 Configurations:
 
