@@ -31,6 +31,7 @@ Filters for blocks and biomes can be included by resource packs or mods to offer
 ## Texture Sets
 Some features in the mod make use of texture sets. These can be composed of any number of individual textures as long as they have a predetermined prefix and end in `.png`. 
 
+### Example:
 The mod will use any PNG in the folder `assets/bettergrassandleaves/textures/blocks/` and whose name starts with `better_algae_` as a valid algae texture. These file may come from any active resource pack or mod, and the mod will ensure to collect and use all unique filenames found.
 
 This means you could, for example, create a custom file named `assets/bettergrassandleaves/textures/blocks/better_algae_new.png` and the mod will use it when rendering algae.
