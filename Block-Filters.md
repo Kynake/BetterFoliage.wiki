@@ -28,14 +28,14 @@ There are two base types of block filters: *block name* or *block class* filters
 
 Both types of filters may optionally start with a `-` character. This makes the filter act as an entry on a blacklist, making the rule disregard blocks that match it instead of allowing them.
 
-When the full list of filter is dynamically assembled in-game all blocking filters from the same source, be it from the player's config file, a resource pack or a mod, will take precedence over other filters in the same file.
+When the game first opens (or when reloading resources via F3+T) the mod will assemble the final lists for each filter from all of the available lists in the game's resource path and will, on top of that, apply the filters from the player's configs. The player's filters will always have priority over any filter originating from a resource pack, so you can always easily override a setting that was added by a resource pack to your own preference.
 
 ***
 A *block name* filter is a string in the form `<modName:blockName:metadata>`, optionally preceded by a blacklist marker.
 
 If `modName` is omitted it defaults to `minecraft`.<br>
 If `metadata` is omitted then the filter will match any instance of a block, no matter which metadata it has.<br>
-At least one of `modName` or `metadata` must be present. `modName` must always be present. 
+At least one of `modName` or `metadata` must be present. `blockName` must always be present. 
 
 ***
 
