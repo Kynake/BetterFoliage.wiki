@@ -1,7 +1,7 @@
 Although the mod already includes compatibility with many mods by default, some of these options can be toggled via the in-game config UI. This menu is hidden in-game unless one of the other related mods is also present, and only the options for the mods currently active will appear.
 
 ### Shader Mods (Angelica or SwanSong)
-- **Extra Shader Wind:** Lets Short Grass and Reeds be affected by the wind effect provided by certain shaders _(default: true)_.<br>
+- **Extra Shader Wind:** Lets modded Extra Leaves, Short Grass, Reeds, Algae and Lilypads be affected by the wind and wave effects provided by certain shaders _(default: true)_.<br>
 _May affect the way shadows are cast by and onto Short Grass if the shader has special treatment for tall grass blocks._
 
 Comparison _(Using Angelica and Complementary Reimagined 5.7.1 as an example)_:
@@ -21,4 +21,4 @@ Comparison:
 <img width="960" height="526" alt="bop_compat_off" src="https://github.com/user-attachments/assets/7cf7c3fa-86f8-42da-8d1b-100d6e46df93" />
 
 ***
-_Last updated: Version 2.1.0_
+_Last updated: Version 2.2.0_
